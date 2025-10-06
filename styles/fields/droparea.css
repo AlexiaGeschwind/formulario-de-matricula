@@ -21,7 +21,7 @@
         border-color: var(--stroke-highlight);
         background-color: var(--surface-secondary);
         & p {
-            color: var(--text-highlight);
+            color: var(--text-tertiary);
         }
     }
 }
