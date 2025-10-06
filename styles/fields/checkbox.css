@@ -1,12 +1,12 @@
 .terms-wrapper {
     margin-top: 3rem;
     display: flex;
-    gap: .75rem;
     align-items: flex-start;
-    & a {
-        font-weight: 500;
-        color: var(--text-highlight);
-    }
+}
+
+& a {
+    font-weight: 500;
+    color: var(--text-highlight);
 }
 
 .checkbox-wrapper {
@@ -19,17 +19,17 @@
     .checkbox-image {
         flex: 0 0 1.5rem;
         height: 1.5rem;
-        background-image: url(../../assets/icons/square-default.svg);
+        background-image: url(../../assets/icons/square.svg);
     }
     &:hover,
     &:focus-within {
         .checkbox-image {
-            background-image: url(../../assets/icons/square-hover.svg);
+            background-image: url(../../assets/icons/square-1.svg);
         }
     }
     &:has(:checked) {
         .checkbox-image {
-            background-image: url(../../assets/icons/square-check.svg);
+            background-image: url(../../assets/icons/checkmark-square-01.svg);
         }
     }
 }

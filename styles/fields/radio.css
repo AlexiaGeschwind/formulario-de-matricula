@@ -14,7 +14,7 @@ label+.radio-wrapper {
     display: grid;
     justify-items: center;
     gap: .5rem;
-    padding: 2rem .5rem .5rem;
+    padding: 2rem .5 rem .5rem;
     position: relative;
     & input,
     & input:hover,
@@ -24,7 +24,7 @@ label+.radio-wrapper {
         inset: 0;
     }
     .radio-image {
-        background-image: url(../../assets/icons/radio-default.svg);
+        background-image: url(../../assets/icons/circle.svg);
         width: 1.5rem;
         height: 1.5rem;
         position: absolute;
@@ -35,12 +35,12 @@ label+.radio-wrapper {
     &:focus-within {
         border: 1px solid var(--stroke-highlight);
         & .radio-image {
-            background-image: url(../../assets/icons/radio-hover.svg);
+            background-image: url(../../assets/icons/circle-1.svg);
         }
         &:has(:checked) {
             border: 2px solid var(--stroke-highlight);
             & .radio-image {
-                background-image: url(../../assets/icons/radio-check.svg);
+                background-image: url(../../assets/icons/checkmark-circle-01.svg);
             }
         }
     }
